@@ -1,0 +1,78 @@
+[
+  {
+    "type": "top",
+    "suiteId": "af573b9fbf35fb57503bebb4",
+    "outfitId": "af573b9fbf35fb57503bebb4",
+    "topId": "8f5a110dd10e214153f5a17a",
+    "handsId": "4fc4c1f657b4b40290a3c46c",
+    "locales": {
+      "en": {
+        "name": "SOKL Leshy 4z",
+        "description": "Leshy 4z 3D leaf suit jacket, autumn camo"
+      }
+    },
+    "topBundlePath": "assets/content/characters/character/prefabs/tshirt_leafsuit_sokl.bundle",
+    "handsBundlePath": "assets/content/hands/hands_leafsuit_sokl/hands_leafsuit_sokl.skin.bundle",
+    "traderId": "5ac3b934156ae10c4430e83c",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 30250,
+    "questRequirements": [],
+    "achievementRequirements": [],
+    "side": [
+      "Bear"
+    ]
+  },
+  {
+    "type": "top",
+    "suiteId": "8ec9cb94dff093794ab3fe53",
+    "outfitId": "8ec9cb94dff093794ab3fe53",
+    "topId": "e40266c47b4deb4e67e61306",
+    "handsId": "07fb19a9e6272d8626b96b8c",
+    "locales": {
+      "en": {
+        "name": "SOKL Leshy 4z (Hood Up)",
+        "description": "Leshy 4z 3D leaf suit jacket with the hood up, autumn camo"
+      }
+    },
+    "topBundlePath": "assets/content/characters/character/prefabs/tshirt_leafsuit_sokl_hood.bundle",
+    "handsBundlePath": "assets/content/hands/hands_leafsuit_sokl/hands_leafsuit_sokl.skin.bundle",
+    "traderId": "5ac3b934156ae10c4430e83c",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 30250,
+    "questRequirements": [],
+    "achievementRequirements": [],
+    "side": [
+      "Bear"
+    ]
+  },
+  {
+    "type": "bottom",
+    "suiteId": "2d09515564a02b78cb0adea8",
+    "outfitId": "2d09515564a02b78cb0adea8",
+    "bottomId": "cfd12cbc862edae0c35de49c",
+    "locales": {
+      "en": {
+        "name": "SOKL Leshy 4z",
+        "description": "Leshy 4z 3D leaf suit pants, autumn camo"
+      }
+    },
+    "bottomBundlePath": "assets/content/characters/character/prefabs/pants_leafsuit_sokl.bundle",
+    "traderId": "5ac3b934156ae10c4430e83c",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "MONEY_ROUBLES",
+    "price": 30250,
+    "questRequirements": [],
+    "achievementRequirements": [],
+    "side": [
+      "Bear"
+    ]
+  }
+]
