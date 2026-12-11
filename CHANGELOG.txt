@@ -2,3 +2,6 @@
 
 ## 1.0.0
 - First release: SOKL Leshy 4z jacket (hood down and hood up) and pants, in autumn camo.
+
+## 1.0.1
+- Adjustments to the textures, I made a better tiled texture of the underlying camo so it should look nicer overall now
